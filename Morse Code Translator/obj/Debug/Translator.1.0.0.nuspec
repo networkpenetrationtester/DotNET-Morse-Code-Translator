@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Translator</id>
+    <version>1.0.0</version>
+    <authors>Translator</authors>
+    <description>Package Description</description>
+    <dependencies>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\Nicava\source\repos\C#\Morse Code Translator\Morse Code Translator\bin\Debug\net6.0\Translator.runtimeconfig.json" target="lib\net6.0\Translator.runtimeconfig.json" />
+    <file src="C:\Users\Nicava\source\repos\C#\Morse Code Translator\Morse Code Translator\bin\Debug\net6.0\Translator.dll" target="lib\net6.0\Translator.dll" />
+  </files>
+</package>
